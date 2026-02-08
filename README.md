@@ -1,59 +1,55 @@
-# SportyTestApp
+# Sporty Test App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.3.
+This project is an Angular application designed to demonstrate product logic and implementation skills.
 
-## Development server
+## Project Overview
 
-To start a local development server, run:
+The project simulates a simplified component from an online bookmaker
+platform.
 
-```bash
-ng serve
-```
+## Getting Started
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### Prerequisites
 
-## Code scaffolding
+- Node.js
+- npm
+- Angular CLI
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Installation
 
-```bash
-ng generate component component-name
-```
+1.  Clone the repository.
+2.  Run `npm install` to install dependencies.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### Running the Application
 
-```bash
-ng generate --help
-```
+Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
 
-## Building
+## Build
 
-To build the project run:
+Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
 
-```bash
-ng build
-```
+# Tools Used
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+As per the assignment rules, this document lists the tools and resources used to assist in the development of this project.
 
-## Running unit tests
+## 1. Angular CLI
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+- **Usage:** Used for project initialization (`ng new`), component generation (`ng g c`), and serving the application locally.
+- **How it helped:** Handled the complex build configuration and file structure setup automatically.
 
-```bash
-ng test
-```
+## 2. Angular Material
 
-## Running end-to-end tests
+- **Usage:** Used for UI components (e.g., buttons, cards, navigation).
+- **How it helped:** Provided accessible, pre-styled components to ensure a consistent look and feel.
 
-For end-to-end (e2e) testing, run:
+## 3. Tailwind CSS
 
-```bash
-ng e2e
-```
+- **Usage:** Used for utility-first styling and responsive layout.
+- **How it helped:** Enabled rapid UI development and easy customization without writing extensive custom CSS.
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## 4. Gemini Code Assist
 
-## Additional Resources
+- **Usage:** Used for generating the initial project documentation (README), scaffolding boilerplate code, and generating mock data for testing.
+- **How it helped:** Accelerated the setup and testing phases.
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+_Note: While these tools assisted in development, the core product logic and implementation decisions were driven by the assignment requirements._
